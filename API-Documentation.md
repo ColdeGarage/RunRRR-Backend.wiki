@@ -1,59 +1,75 @@
 # API Documentation
+## API固定傳入的參數（除了下載）
+* `operator_uid`:使用者的uid
+## API固定回傳的參數（除了下載）
+* `uid`:目標使用者
+* `object`:目標物件（隊員,任務）
+* `action`:目標動作
+* `brea`: API Status
+* `server time`: 伺服器時間
+
+## Brea Value meaning 
+brea value | 意思
+---|---
+0|Correct
+1|Database Error
+2|Incomplete fields
+3|No target value in database
+
 
 ## 隊員
-動作|API 路徑|Method|後台|APP端|統一要傳入的參數|傳入參數|統一要傳回的參數|傳回參數
-:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-更新死活|/member/liveordie|Put|v|v|operator_uid|uid, status|uid, object, action, brea, server_time|status
-更新位置|/member/update|Put||v|operator_uid|uid, position_e, position_n|uid, object, action, brea, server_time|valid_area
-發出緊急狀況|/member/callhelp|Put||v|operator_uid|uid, position_e, position_n|uid, object, action, brea, server_time|
-讀取|/member/read|Get|v|v|operator_uid|(uid)|uid, object, action, brea, server_time|詳見Object
-登入驗證|/member/login|Post||v||email, password|uid, object, action, brea, server_time|correct
-增減錢錢|/member/money|Put|v||operator_uid|uid, money_amount|uid, object, action, brea, server_time|
+
+動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
+---|---|---|---|---|---|---|
+更新死活|/member/liveordie|Put|v|v|uid, status|status
+更新位置|/member/update|Put||v|uid, position_e, position_n|valid_area
+發出緊急狀況|/member/callhelp|Put||v|uid, position_e, position_n|
+讀取|/member/read|Get|v|v|(uid)|詳見Object
+登入驗證|/member/login|Post||v|email, password|correct
+增減錢錢|/member/money|Put|v||uid, money_amount|
 
 ## 任務
-動作|API 路徑|Method|後台|APP端|統一要傳入的參數|傳入參數|統一要傳回的參數|傳回參數
-:------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-新建|/mission/create|Post|v||operator_uid|詳見Object(除了mid)|uid, object, action, brea, server_time|mid
-編輯|/mission/edit|Put|v||operator_uid|mid,(要改的東西）|uid, object, action, brea, server_time|
-刪除|/mission/delete|Del|v||operator_uid|mid|uid, object, action, brea, server_time|
-讀取|/mission/read|Get|v|v|operator_uid|(mid)|uid, object, action, brea, server_time|詳見 Object
+動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
+---|---|---|---|---|---|---|
+新建|/mission/create|Post|v||詳見Object(除了mid)|mid
+編輯|/mission/edit|Put|v||mid,(要改的東西）|
+刪除|/mission/delete|Del|v||mid|
+讀取|/mission/read|Get|v|v|(mid)|詳見 Object
 
 ## 回報
-動作|API 路徑|Method|後台|APP端|統一要傳入的參數|傳入參數|統一要傳回的參數|傳回參數
-:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-新建|/report/create|Post||v|operator_uid|mid, image|uid, object, action, brea, server_time|rid
-審核|/report/check|Put|v||operator_uid|rid, status|uid, object, action, brea, server_time|status
-編輯|/report/edit|Put||v|operator_uid|rid, image|uid, object, action, brea, server_time|
-取消|/report/delete|Del|v||operator_uid|rid|uid, object, action, brea, server_time|
-讀取|/report/read|Get|v|v|operator_uid|uid or mid|uid, object, action, brea, server_time|詳見 Object
+動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
+---|---|---|---|---|---|---|
+新建|/report/create|Post||v|mid, image|rid
+審核|/report/check|Put|v||rid, status|status
+編輯|/report/edit|Put||v|rid, image|
+取消|/report/delete|Del|v||rid|
+讀取|/report/read|Get|v|v|uid or mid|詳見 Object
 
-## 道具
-
-動作|API 路徑|Method|後台|APP端|統一要傳入的參數|傳入參數|統一要傳回的參數|傳回參數
-:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-新增|/tool/create|Post|v||operator_uid|詳見Object(除了tid)|uid, object, action, brea, server_time|tid
-刪除|/tool/delete|Del|v||operator_uid|tid|uid, object, action, brea, server_time|
-購買|/tool/purchase|||v|operator_uid|tid|uid, object, action, brea, server_time|
-使用|/tool/use|||v|operator_uid|tid|uid, object, action, brea, server_time|詳見Object
-讀取|/tool/read|Get|v|v|operator_uid|(tid)|uid, object, action, brea, server_time|詳見Object
+## 工具
+動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
+---|---|---|---|---|---|---|
+新增|/tool/create|Post|v||詳見Object(除了tid)|tid
+刪除|/tool/delete|Del|v||tid|
+購買|/tool/purchase|||v|tid|
+使用|/tool/use|||v|tid|詳見Object
+讀取|/tool/read|Get|v|v|(tid)|詳見Object
 
 ## 線索
-動作|API 路徑|Method|後台|APP端|統一要傳入的參數|傳入參數|統一要傳回的參數|傳回參數
-:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-新增|/clue/create|Post|v||operator_uid|content|uid, object, action, brea, server_time|cid
-刪除|/clue/delete|Del|v||operator_uid|cid|uid, object, action, brea, server_time|
-讀取|/clue/read|Get|v|v|operator_uid|(cid)|uid, object, action, brea, server_time|content
+動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
+---|---|---|---|---|---|---|
+新增|/clue/create|Post|v||content|cid
+刪除|/clue/delete|Del|v||cid|
+讀取|/clue/read|Get|v|v|(cid)|content
 
 ## 背包
-動作|API 路徑|Method|後台|APP端|統一要傳入的參數|傳入參數|統一要傳回的參數|傳回參數
-:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-新增|/pack/create|Post|v|v|operator_uid|詳見Object(除了pid)|uid, object, action, brea, server_time|pid
-刪除|/pack/delete|Del|v|v|operator_uid|pid|uid, object, action, brea, server_time|
-讀取|/pack/read|Get|v|v|operator_uid|(uid)|uid, object, action, brea, server_time|Object
+動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
+---|---|---|---|---|---|---|
+新增|/pack/create|Post|v|v|詳見Object(除了pid)|pid
+刪除|/pack/delete|Del|v|v|pid|
+讀取|/pack/read|Get|v|v|(uid)|Object
 
 ## 下載
-動作|API 路徑|Method|後台|APP端|統一要傳入的參數|傳入參數|統一要傳回的參數|傳回參數
-:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-相片|/download/img/filename|Get|v|||||
-地圖|/download/map/filename|Get|v|v||||
-
+動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
+---|---|---|---|---|---|---|
+相片|/download/img/filename|Get|v|||
+地圖|/download/map/filename|Get|v|v||
