@@ -1,4 +1,3 @@
-# API Documentation
 ## API固定傳入的參數（除了下載）
 * `operator_uid`:使用者的uid
 ## API固定回傳的參數（除了下載）
