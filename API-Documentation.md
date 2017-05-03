@@ -3,7 +3,6 @@
 ## 隊員
 動作|API 路徑|Method|後台|APP端|統一要傳入的參數|傳入參數|統一要傳回的參數|傳回參數
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-新建|/member/create||v|||//要用什麼註冊XD||name, uid
 更新死活|/member/liveordie|Put|v|v|operator_uid|uid, status|uid, object, action, brea, server_time|status
 更新位置|/member/update|Put||v|operator_uid|uid, position_e, position_n|uid, object, action, brea, server_time|valid_area
 發出緊急狀況|/member/callhelp|Put||v|operator_uid|uid, position_e, position_n|uid, object, action, brea, server_time|
