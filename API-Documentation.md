@@ -1,4 +1,4 @@
-## API固定傳入的參數（除了下載）
+## API固定傳入的參數（除了登入與下載）
 * `operator_uid`:使用者的uid
 ## API固定回傳的參數（除了下載）
 * `uid`:目標使用者
@@ -15,16 +15,14 @@ brea value | 意思
 2|Incomplete fields
 3|No target value in database
 
-
 ## 隊員
-
 動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
 ---|---|---|---|---|---|---|
 更新死活|/member/liveordie|Put|v|v|uid, status|status
 更新位置|/member/update|Put||v|uid, position_e, position_n|valid_area
 發出緊急狀況|/member/callhelp|Put||v|uid, position_e, position_n|
 讀取|/member/read|Get|v|v|(uid)|詳見Object
-登入驗證|/member/login|Post||v|email, password|correct
+登入驗證|/member/login|Post|v|v|email, password|correct
 增減錢錢|/member/money|Put|v||uid, money_amount|
 
 ## 任務
