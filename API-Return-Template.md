@@ -5,6 +5,7 @@ Every return JSON should include the following 4 entries.<br>
 * `object`: Object type of target object, which is same as api path
 * `action`: Action to the target object, which is same as api path
 * `brea`: Status code, 0 is correct.
+* `server_time`: Server time with UTC+8.
 
 An alternative payload is sent back if there's some query information.
 * `payload`: The return information of target object
@@ -25,7 +26,8 @@ Return JSON of  `/api/v1/member/callhelp`
   "uid": 86,
   "object": "member",
   "action": "callhelp",
-  "brea": 0
+  "brea": 0,
+  "server_time": "2017-04-01T14:38:29.765Z"
 }
 ```
 
@@ -37,6 +39,7 @@ Return JSON of  `/api/v1/report/create`
   "object": "report",
   "action": "create",
   "brea": 0,
+  "server_time": "2017-04-01T14:38:29.765Z",
   "payload":{
         "type": "Attribute Name",
         "rid": 16
@@ -52,6 +55,7 @@ Return JSON of  `/api/v1/mission/read`(requesting mid 12)
   "object": "report",
   "action": "create",
   "brea": 0,
+  "server_time": "2017-04-01T15:24:59.987Z",
   "payload":{
         "type": "Objects",
         "objects": [
@@ -81,6 +85,7 @@ Return JSON of  `/api/v1/mission/read` (No designate mid
   "object": "report",
   "action": "create",
   "brea": 0,
+  "server_time": "2017-04-01T15:24:59.987Z",
   "payload":{
         "type": "Objects",
         "objects": [
