@@ -42,7 +42,7 @@ brea value | 意思
 取消|/report/delete|Del|v||rid|
 讀取|/report/read|Get|v|v|uid or mid|詳見 Object
 
-## 工具
+## 道具
 動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
 ---|---|---|---|---|---|---|
 新增|/tool/create|Post|v||詳見Object(除了tid)|tid
