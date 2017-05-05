@@ -47,8 +47,6 @@ brea value | 意思
 ---|---|---|---|---|---|---|
 新增|/tool/create|Post|v||詳見Object(除了tid)|tid
 刪除|/tool/delete|Del|v||tid|
-購買|/tool/purchase|||v|tid|
-使用|/tool/use|||v|tid|詳見Object
 讀取|/tool/read|Get|v|v|(tid)|詳見Object
 
 ## 線索
