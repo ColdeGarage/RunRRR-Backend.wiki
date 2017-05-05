@@ -20,7 +20,7 @@
 |結束時間||time_end|datetime|
 |完成獎金||prize|int|
 |完成線索|用 Clue ID|clue|int|
-|分類|主線/支線/緊急|class|enum|
+|分類|主線/支線/緊急|class|enum|MAIN/SUB/URG
 |分數||score|int|
 |地點經度||location_e|double|
 |地點緯度||location_n|double|
@@ -50,7 +50,7 @@
 ---|---|---|---|---
 |背包索引 ID||pid|int|**PRIMARY INDEX**
 |UID||uid|int|
-|類別|tool/clue|class|enum|
+|類別|道具/線索|class|enum|TOOL/CLUE
 |ID||id|int|
 
 ## 線索 Clue
