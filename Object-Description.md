@@ -59,3 +59,11 @@
 |線索 ID||cid|int|**PRIMARY INDEX**
 |內容||content|text|
 
+## 認證權杖 Authencation
+欄位|說明|DB Colume Name|DB Colume Type|備註
+---|---|---|---|---
+|權杖紀錄索引 ID||aid|int|**PRIMARY INDEX**
+|使用者 ID||uid|int|	
+|權杖||token|text|	
+|權限等級|0~255，小隊員 10，其餘 100 以上|auth_level|int	
+|認證時間||time|datetime	|
