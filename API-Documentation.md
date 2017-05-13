@@ -34,6 +34,8 @@ brea value | 意思
 刪除|/mission/delete|Del|v||mid|
 讀取|/mission/read|Get|v|v|(mid)|[詳見 Object](https://github.com/ColdeGarage/RunRRR-Backend/wiki/Object-Description#%E4%BB%BB%E5%8B%99-mission)
 
+  備註：前台讀取已開始的任務，後台則讀取所有任務
+
 ## 回報
 動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
 ---|---|---|---|---|---|---|
