@@ -46,7 +46,7 @@ brea value | 意思
 ## 道具
 動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
 ---|---|---|---|---|---|---|
-新增|/tool/create|Post|v||詳見Object(除了tid)|tid
+新增|/tool/create|Post|v||image, Object(除了tid,url)|tid
 刪除|/tool/delete|Del|v||tid|
 讀取|/tool/read|Get|v|v|(tid)|[詳見Object](https://github.com/ColdeGarage/RunRRR-Backend/wiki/Object-Description#%E9%81%93%E5%85%B7-tool)
 
