@@ -23,7 +23,7 @@ brea value | 意思
 登入驗證|/member/login|Post|v|v|email, password|token, correct
 更新死活|/member/liveordie|Put|v|v|uid, status|status
 更新位置|/member/update|Put||v|uid, position_e, position_n|valid_area
-發出緊急狀況|/member/callhelp|Put||v|uid, position_e, position_n|
+發出緊急狀況|/member/callhelp|Put|v|v|uid, position_e, position_n, help_status|
 讀取|/member/read|Get|v|v|(uid)|[詳見Object](https://github.com/ColdeGarage/RunRRR-Backend/wiki/Object-Description#%E9%9A%8A%E5%93%A1-member)
 增減錢錢|/member/money|Put|v||uid, money_amount|
 
