@@ -16,6 +16,7 @@ brea value | 意思
 2|Incomplete fields
 3|No target value in database
 4|Authentication failed
+5|Item already in database
 
 ## 隊員
 動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
