@@ -31,7 +31,7 @@ brea value | 意思
 ## 任務
 動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
 ---|---|---|---|---|---|---|
-新建|/mission/create|Post|v||詳見Object(除了mid)|mid (int)
+新建|/mission/create|Post|v||詳見Object(除了mid), image(optional)|mid (int)
 編輯|/mission/edit|Put|v||mid,(要改的東西）|
 刪除|/mission/delete|Del|v||mid|
 讀取|/mission/read|Get|v|v|(mid)|[詳見 Object](https://github.com/ColdeGarage/RunRRR-Backend/wiki/Object-Description#%E4%BB%BB%E5%8B%99-mission)
