@@ -23,8 +23,10 @@
 |完成線索|用 Clue ID|clue|int|
 |分類|主線/支線/緊急|class|enum|MAIN/SUB/URG
 |分數||score|int|
+|照片 URL||url|text|
 |地點經度||location_e|double|
 |地點緯度||location_n|double|
+|創建時間||time|datetime|
 
 ## 回報 Report
 欄位|說明|DB Colume Name|DB Colume Type|備註
