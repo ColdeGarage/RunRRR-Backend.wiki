@@ -119,3 +119,25 @@ Return JSON of  `/api/v1/mission/read` (No designate mid
   }
 }
 ```
+
+#### Contact information return
+Return JSON of  `/utility/0`
+```JSON
+{
+  "status": 0,
+  "object": [
+    {
+      "team": 1,
+      "name": "No name",
+      "nickname": "No nickname",
+      "phone": "0900000000"
+    },
+    {
+      "team": 2,
+      "name": "Hi",
+      "nickname": "Blablabla",
+      "phone": "0911111111"
+    }
+  ]
+}
+```
