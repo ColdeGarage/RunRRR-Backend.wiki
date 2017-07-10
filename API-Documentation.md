@@ -73,3 +73,4 @@ brea value | 意思
 ---|---|---|---|---|---|---|
 相片|/download/img/filename|Get|v|||
 地圖|/download/map/filename|Get|v|v||
+聯絡人|/utility/squadnumber|Get|v|v||[詳見Object]|
