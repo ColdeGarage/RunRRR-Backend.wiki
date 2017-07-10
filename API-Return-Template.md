@@ -120,7 +120,7 @@ Return JSON of  `/api/v1/mission/read` (No designate mid
 }
 ```
 
-#### Contact information return
+### Contact information return
 Return JSON of  `/utility/0`
 ```JSON
 {
@@ -141,3 +141,7 @@ Return JSON of  `/utility/0`
   ]
 }
 ```
+* `status` is for returning status recognition. 0 for success and >0 for error.
+* `name` for squad leader's real name and  `nickname` for nickname.
+* `team` for squad id. The possible id will be 1~12.
+* `phone` for the leader's cell phone number without dash -
