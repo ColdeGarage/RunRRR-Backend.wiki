@@ -73,4 +73,4 @@ brea value | 意思
 ---|---|---|---|---|---|---|
 相片|/download/img/filename|Get|v|||
 地圖|/download/map/filename|Get|v|v||
-聯絡人|/utility/squadnumber|Get|v|v||[詳見API Return Template](https://github.com/ColdeGarage/RunRRR-Backend/wiki/API-Return-Template#contact-information-return)|
+聯絡人|/utility/squadnumber|Get|v|v|squad|[詳見API Return Template](https://github.com/ColdeGarage/RunRRR-Backend/wiki/API-Return-Template#contact-information-return)|
