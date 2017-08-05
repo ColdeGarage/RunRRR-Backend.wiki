@@ -27,6 +27,7 @@ brea value | 意思
 發出緊急狀況|/member/callhelp|Put|v|v|uid, position_e, position_n|
 讀取|/member/read|Get|v|v|(uid)|[詳見Object](https://github.com/ColdeGarage/RunRRR-Backend/wiki/Object-Description#%E9%9A%8A%E5%93%A1-member)
 增減錢錢|/member/money|Put|v||uid, money_amount|
+增減分數|/member/score|Put|v||uid, score|
 
 ## 任務
 動作|API 路徑|Method|後台|APP端|傳入參數|傳回參數
